@@ -1,0 +1,298 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(./images/bg-tablet-pattern.svg);
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: 500px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================= NAVIGATION ================= */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.start button {
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin: 60px 0;
+}
+
+.better-products h1 {
+    margin-bottom: 20px;
+}
+
+.better-products p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.better-products button {
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* ================= STARTER SECTION ================= */
+
+.starter {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 80px 0;
+}
+
+.num {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.num button {
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.paragraph p {
+    line-height: 1.6;
+}
+
+/* ================= TESTIMONIALS ================= */
+
+.said {
+    text-align: center;
+    margin: 60px 0 30px 0;
+}
+
+.closing {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.Anisha {
+    background-color: hsl(0, 0%, 98%);
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+}
+
+.Anisha img {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+/* ================= CTA ================= */
+
+.started {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.started button {
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+}
+
+.Simplify {
+    background-color: hsl(12, 88%, 59%);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 30px;
+    flex-wrap: wrap;
+}
+
+.orange button {
+    background-color: white;
+    color: hsl(12, 88%, 59%);
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: none;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: lightblue;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer li {
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+}
+
+input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+/* ================================================= */
+/* ================= TABLET ======================== */
+/* ================================================= */
+
+@media (max-width: 1024px) {
+
+    .header,
+    .starter {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Simplify {
+        text-align: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    body {
+        background-size: 350px;
+    }
+}
+
+/* ================================================= */
+/* ================= MOBILE ======================== */
+/* ================================================= */
+
+@media (max-width: 768px) {
+
+    /* Hamburger visible */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide desktop nav */
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        display: none;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .start {
+        display: none;
+    }
+
+    .header,
+    .starter,
+    .closing,
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    body {
+        background-position: top center;
+        background-size: 250px;
+    }
+}
+
+/* ================================================= */
+/* ================= SMALL PHONES ================== */
+/* ================================================= */
+
+@media (max-width: 480px) {
+
+    body {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
